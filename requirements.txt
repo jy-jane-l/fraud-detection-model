@@ -1,0 +1,10 @@
+# Tested with Python 3.12. Exact versions the notebook and fraud_model.pkl were produced with.
+# (The .pkl must be loaded with the same scikit-learn / lightgbm versions.)
+numpy==2.4.4
+pandas==3.0.2
+scipy==1.17.1
+scikit-learn==1.8.0
+lightgbm==4.7.0
+matplotlib==3.10.8
+seaborn==0.13.2
+joblib==1.5.3
