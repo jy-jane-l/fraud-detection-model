@@ -2,15 +2,15 @@ A machine learning project developed to identify potentially fraudulent financia
 
 **Methodology** 
 Data preprocessing and missing-value handling
-Feature engineering based on transaction frequency, spending patterns, account age and behavioural risk indicators.
-Ensemble modelling combining Logistic Regression and Gradient Boosting.
-Fraud probability prediction on unseen transaction data.
+Feature engineering based on transaction frequency, spending patterns, account age and behavioural risk indicators
+Ensemble modelling combining Logistic Regression and Gradient Boosting
+Fraud probability prediction on unseen transaction data
 
 **Repository Contents**
-ruby&jy_prediction_notebook.ipynb — Feature engineering and prediction pipeline.
-model.pkl — Pretrained ensemble model.
-fraud_model.pkl — Additional saved model artifact.
-predictions.csv — Generated fraud probability predictions.
+ruby&jy_prediction_notebook.ipynb (Feature engineering and prediction pipeline)
+model.pkl (retrained ensemble model)
+fraud_model.pkl (Additional saved model artifact)
+predictions.csv (Generated fraud probability predictions)
 
 **Technologies Used**: Python, Pandas, NumPy, Joblib, Jupyter Notebook
 
