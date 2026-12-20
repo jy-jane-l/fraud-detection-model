@@ -1,12 +1,12 @@
 A machine learning project developed to identify potentially fraudulent financial transactions using transaction behaviour, account characteristics and historical spending patterns.
 
-**Methodology** 
+**Methodology:** 
 Data preprocessing and missing-value handling
 Feature engineering based on transaction frequency, spending patterns, account age and behavioural risk indicators
 Ensemble modelling combining Logistic Regression and Gradient Boosting
 Fraud probability prediction on unseen transaction data
 
-**Repository Contents**
+**Repository Contents:**
 ruby&jy_prediction_notebook.ipynb (Feature engineering and prediction pipeline)
 model.pkl (retrained ensemble model)
 fraud_model.pkl (Additional saved model artifact)
@@ -14,8 +14,8 @@ predictions.csv (Generated fraud probability predictions)
 
 **Technologies Used**: Python, Pandas, NumPy, Joblib, Jupyter Notebook
 
-**Usage**
+**Usage:**
 Install the required dependencies and place test.csv and model.pkl in the notebook directory and run all cells to generate predictions.csv.
 
-**Output**
+**Output:**
 Each transaction receives a fraud probability between 0 and 1, with higher values indicating a greater predicted likelihood of fraudulent activity.
